@@ -1,0 +1,11 @@
+pset,cancer,cleared_frac,high_clearance,p_dorm,p_reservoir,residual_dormancy,p_overt,rare_colonization,pref_share,preferred_is_modal,original_overt_pref_dorm
+OFF,Prostate,0.4126325495620101,False,0.2485,0.2485,True,0.0545,True,0.5447761194029851,True,"(1, 1, 0)"
+OFF,ER+ Breast,0.4044943820224719,False,0.231,0.231,True,0.156,True,0.4454428754813864,True,"(1, 1, 2)"
+OFF,Lung,0.3322660098522167,False,0.177,0.177,True,0.2345,True,0.3475469967904631,True,"(0, 0, 2)"
+OFF,Melanoma,0.3707680646791308,False,0.2255,0.2255,True,0.1875,True,0.3359683794466403,True,"(0, 0, 2)"
+OFF,Colorectal,0.3660864682762493,False,0.2045,0.2045,True,0.2245,True,0.4024390243902439,True,"(1, 1, 2)"
+ON,Prostate,0.3533886583679115,False,0.2565,0.327,True,0.029,True,0.365079365079365,True,"(1, 1, 0)"
+ON,ER+ Breast,0.348314606741573,False,0.2415,0.3175,True,0.1085,True,0.4394299287410926,True,"(1, 1, 2)"
+ON,Lung,0.3056650246305418,False,0.1895,0.3125,True,0.2065,True,0.3372626064178127,True,"(0, 0, 2)"
+ON,Melanoma,0.3182162708438605,False,0.248,0.335,True,0.1475,True,0.3257978723404255,True,"(0, 0, 2)"
+ON,Colorectal,0.3182481751824818,False,0.2395,0.329,True,0.182,True,0.3805309734513274,True,"(1, 1, 2)"
