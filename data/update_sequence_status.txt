@@ -1,0 +1,10 @@
+LIVE 2026-11-26 05:24:17 PM PT
+Module: code/update_sequence.py (quick fix -> UPDATE ALL -> undo -> Timestamp -> do it again -> syntax->autocorrect). Log: data/update_sequence_log.jsonl
+Covered paths:
+ - code/calibrate_v3.py final params_<scenario>.json write (wired in source; applies to any calibrate_v3.py process started from now on)
+ - params_calibrated.json final write (done through the routine at go-live: verified, 0 corrections, byte-identical)
+ - Running calibration process (PID 229906, started before the module existed) CANNOT be hot-patched: its remaining outputs
+   (params_profile_shed0.5.json, params_profile_shed2.0.json) are passed through the routine as they are written by code/update_watch.py (watcher, running)
+ - Retroactive verification of all 14 finished data/calibration/params_*.json: all verified, 0 corrections, 0 errors
+ - Iterate-level updates inside the already-running calibration loop are not covered (process predates the module); no further calibration processes are planned
+ - The sweep processes (run_sweep_v3.py sens) do not write parameter files
