@@ -1,0 +1,160 @@
+{
+ "_note": "Data-grounded calibration. Organ permissiveness = MSK-MET (Nguyen 2022) site frequencies; circulation survival from Luzzi 1998; per-cancer shedding and dormancy rates calibrated to published 10-year distant-metastasis and DTC-prevalence targets. Speculative modeling only.",
+ "months": 120,
+ "levy_weights": {
+  "clear": 1,
+  "detach": 7,
+  "fail": 2,
+  "colonize": 14,
+  "exit": 4
+ },
+ "cell_init": {
+  "immune_evasion_lo": 0.3,
+  "immune_evasion_span": 0.4
+ },
+ "fit_mix": [
+  0.55,
+  0.45
+ ],
+ "shed_rate": 2.0,
+ "circ_clear_p": 0.2,
+ "arrest_p": 0.98,
+ "seed_threshold": 0.25,
+ "dorm_clear_p": 0.10486,
+ "exit_p": 0.005,
+ "col_threshold_pref": 0.3,
+ "col_threshold_other": 0.42,
+ "col_accept": 0.65,
+ "dormancy": {
+  "initial_depth": 0.8,
+  "restore_rate": 0.25,
+  "exit_factor": 0.5,
+  "fail_gain": 0.2,
+  "high_cutoff": 0.5
+ },
+ "salience": {
+  "valuation_threshold": 0.65,
+  "weights": [
+   0.3,
+   0.25,
+   0.25,
+   0.2
+  ],
+  "weights_tension": [
+   0.5,
+   0.25,
+   0.1,
+   0.2
+  ],
+  "tension_hi": 0.8
+ },
+ "homeostasis": {
+  "rest_load": 40,
+  "rest_bump": 0.2
+ },
+ "cancers": {
+  "Prostate": {
+   "seed": 17,
+   "organ_permissiveness": {
+    "bone": 0.6464,
+    "lung": 0.1402,
+    "liver": 0.1544,
+    "lymph": 0.4268
+   },
+   "shed_rate": 0.5298,
+   "msk_met_n_metastatic": 1762,
+   "target_overt10": 0.044
+  },
+  "ER+ Breast": {
+   "seed": 42,
+   "organ_permissiveness": {
+    "bone": 0.6672,
+    "lung": 0.3041,
+    "liver": 0.5169,
+    "brain": 0.1972
+   },
+   "shed_rate": 1.6525,
+   "msk_met_n_metastatic": 1151,
+   "target_overt10": 0.15
+  },
+  "Lung": {
+   "seed": 99,
+   "organ_permissiveness": {
+    "lung": 0.4969,
+    "bone": 0.4751,
+    "liver": 0.2231,
+    "brain": 0.341
+   },
+   "shed_rate": 60.0,
+   "msk_met_n_metastatic": 3349,
+   "target_overt10": 0.2
+  },
+  "Melanoma": {
+   "seed": 123,
+   "organ_permissiveness": {
+    "lung": 0.5126,
+    "skin": 0.317,
+    "liver": 0.3142,
+    "brain": 0.3198
+   },
+   "shed_rate": 3.2254,
+   "msk_met_n_metastatic": 716,
+   "target_overt10": 0.12
+  },
+  "Colorectal": {
+   "seed": 77,
+   "organ_permissiveness": {
+    "liver": 0.6695,
+    "lung": 0.4704,
+    "bone": 0.1654,
+    "peritoneum": 0.4071
+   },
+   "shed_rate": 1.7407,
+   "msk_met_n_metastatic": 2938,
+   "target_overt10": 0.21
+  }
+ },
+ "targets": {
+  "overt10": {
+   "Prostate": 0.044,
+   "ER+ Breast": 0.15,
+   "Lung": 0.2,
+   "Melanoma": 0.12,
+   "Colorectal": 0.21
+  },
+  "dtc_prevalence": 0.306,
+  "dorm_per_extravasation": 0.439,
+  "organ_share": {
+   "Prostate": {
+    "bone": 0.6464,
+    "lung": 0.1402,
+    "liver": 0.1544,
+    "lymph": 0.4268
+   },
+   "ER+ Breast": {
+    "bone": 0.6672,
+    "lung": 0.3041,
+    "liver": 0.5169,
+    "brain": 0.1972
+   },
+   "Lung": {
+    "lung": 0.4969,
+    "bone": 0.4751,
+    "liver": 0.2231,
+    "brain": 0.341
+   },
+   "Melanoma": {
+    "lung": 0.5126,
+    "skin": 0.317,
+    "liver": 0.3142,
+    "brain": 0.3198
+   },
+   "Colorectal": {
+    "liver": 0.6695,
+    "lung": 0.4704,
+    "bone": 0.1654,
+    "peritoneum": 0.4071
+   }
+  }
+ }
+}

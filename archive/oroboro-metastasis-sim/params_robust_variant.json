@@ -1,0 +1,131 @@
+{
+ "_note": "OPTIONAL robustness variant (NOT the paper-table set): >=90% of disseminated events cleared, more dissemination events, lower colonization attempt rate. Numbers will not equal the paper table.",
+ "levy_weights": {
+  "clear": 1,
+  "detach": 7,
+  "fail": 2,
+  "colonize": 14,
+  "exit_attempt": 4,
+  "_note": "clear/detach/fail/colonize are the paper's standardized weights; exit_attempt (+4) exists in the original code but NOT in the paper's list (no exit attempts occurred in the 5 table runs)."
+ },
+ "months": 120,
+ "n_cells": 400,
+ "p_dissemination_event_per_month": 0.4,
+ "p_clear_given_dissemination": 0.9,
+ "p_colonization_attempt_per_month": 0.03,
+ "p_colonization_accept": 0.65,
+ "fit_threshold_preferred": 0.3,
+ "fit_threshold_other": 0.42,
+ "fit_epigenetic_mix": [
+  0.55,
+  0.45
+ ],
+ "dormancy": {
+  "detach_gain": 0.5,
+  "fail_gain": 0.1,
+  "colonize_loss": 0.6,
+  "high_dormancy_cutoff": 0.5,
+  "exit_eligible_above": 0.6,
+  "exit_rate": 0.012,
+  "exit_dormancy_factor": 0.5
+ },
+ "cell_init": {
+  "immune_evasion": [
+   0.3,
+   0.4
+  ],
+  "note": "immune_evasion is initialized in the original but never used"
+ },
+ "cancers": {
+  "Prostate": {
+   "seed": 17,
+   "organ_permissiveness": {
+    "bone": 0.85,
+    "lung": 0.25,
+    "liver": 0.18,
+    "lymph": 0.3
+   }
+  },
+  "ER+ Breast": {
+   "seed": 42,
+   "organ_permissiveness": {
+    "bone": 0.7,
+    "lung": 0.4,
+    "liver": 0.35,
+    "brain": 0.2
+   }
+  },
+  "Lung": {
+   "seed": 99,
+   "organ_permissiveness": {
+    "lung": 0.6,
+    "bone": 0.45,
+    "liver": 0.4,
+    "brain": 0.5
+   }
+  },
+  "Melanoma": {
+   "seed": 123,
+   "organ_permissiveness": {
+    "lung": 0.55,
+    "skin": 0.5,
+    "liver": 0.4,
+    "brain": 0.45
+   }
+  },
+  "Colorectal": {
+   "seed": 77,
+   "organ_permissiveness": {
+    "liver": 0.75,
+    "lung": 0.4,
+    "bone": 0.25,
+    "peritoneum": 0.35
+   }
+  }
+ },
+ "paper_table": {
+  "Prostate": {
+   "preferred": "bone",
+   "overt": 1,
+   "preferred_mets": 1,
+   "dormant": 0,
+   "levy": 36
+  },
+  "ER+ Breast": {
+   "preferred": "bone",
+   "overt": 1,
+   "preferred_mets": 1,
+   "dormant": 2,
+   "levy": 71
+  },
+  "Lung": {
+   "preferred": "lung",
+   "overt": 0,
+   "preferred_mets": 0,
+   "dormant": 2,
+   "levy": 30
+  },
+  "Melanoma": {
+   "preferred": "lung",
+   "overt": 0,
+   "preferred_mets": 0,
+   "dormant": 2,
+   "levy": 39
+  },
+  "Colorectal": {
+   "preferred": "liver",
+   "overt": 1,
+   "preferred_mets": 1,
+   "dormant": 2,
+   "levy": 70
+  }
+ },
+ "sketch_port": {
+  "n_cells": 18,
+  "levy_detach": 8,
+  "levy_attach": 5,
+  "n_pulses": 60,
+  "p_detach_pulse": 0.5,
+  "_note": "n_pulses and p_detach_pulse are INVENTED (the sketch's pulses are button clicks)."
+ }
+}
